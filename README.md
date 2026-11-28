@@ -72,4 +72,59 @@ The objective is to transform raw transactional data into actionable business in
 - Interactive city and customer type filters
 
 ![Sales Overview](visualizations/sales_overview.png)
+### Page 2: Detailed Sales Insights
+
+- Monthly revenue trend
+- Payment method distribution
+- Revenue by day of week
+- Revenue by time of day
+- Interactive date and branch filters
+
+![Detailed Sales Insights](visualizations/detailed_sales_insights.png)
+
+## Key Business Insights
+
+- Naypyitaw generated the highest revenue among the three cities.
+- Food and beverages was the highest revenue-generating product category.
+- January recorded the highest monthly revenue at 116.3K.
+- February recorded the lowest monthly revenue at 97.2K.
+- March revenue recovered to 109.5K.
+- Saturday generated the highest weekday revenue at approximately 56K.
+- Afternoon generated the highest revenue at approximately 148K.
+- Members generated more revenue than normal customers.
+- Ewallet accounted for 34.5% of transactions, followed by cash at 34.4% and credit cards at 31.1%.
+
+## Business Recommendations
+
+- Optimize staffing during afternoon hours and Saturdays.
+- Maintain adequate inventory for high-performing product categories.
+- Encourage membership registrations and customer loyalty.
+- Support multiple payment methods.
+- Investigate the reasons behind February's revenue decline.
+
+## Project Structure
+
+| File or Folder | Description |
+|---|---|
+| supermarket_analysis_final.sql | SQL queries and analysis |
+| super market analysis.pbix | Interactive Power BI dashboard |
+| visualizations/ | Dashboard screenshots |
+| README.md | Project documentation |
+
+## Skills Demonstrated
+
+- Data cleaning and validation
+- SQL querying
+- Exploratory data analysis
+- Common Table Expressions (CTEs)
+- Window functions
+- DAX calculations
+- KPI development
+- Interactive dashboard design
+- Data storytelling
+- Business analysis
+
+## Conclusion
+
+This project demonstrates the ability to transform transactional data into meaningful business insights using MySQL and Power BI. It combines SQL-based analysis with interactive visualizations to support data-driven business decisions.
 
